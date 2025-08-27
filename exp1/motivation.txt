@@ -1,0 +1,18 @@
+the motivation for this experiment is to look at different learning rates 
+using Adam optimizer and first to find uniform lr that find the most aggressive
+increases in testing accuracy
+
+-----------------------------
+first observation is that an initial lr of 0.0001 seems to be optimal. In just a few
+epochs, it has achieved 83% in testing accuracy. the first version will be deleted
+since it has not performed fast enough. It started out with an lr of 0.005 and decreased
+to 0.001. no significant gains were seen (stayed around 10% after few epochs). The next
+part of this experiment is to compare 1e-5 (version4) with 1e-4 (version3) 
+and the base of 1e-3 (version2).
+-----------------------------
+
+through eight epochs, version3 has reach a max testing accuracy of 92.2%. i'm going to delete
+the other versions and start a new experiment looking a stochastic gradient descent (no momentum)
+and see what learning rates will have the fastest convergence. I eventually want to use the 
+most optimal lr with sgd to use to 'finetune' the best model for version3 of this experiment to see 
+if i can increase the accuracy more

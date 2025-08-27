@@ -1,0 +1,27 @@
+in this experiment stochastic gradient descent (without momentum) is being used
+with different learning rates to see what learning rate is most optimal to reach 
+a high testing accuracy
+
+---------------------------------------------------
+
+for version1, a lr of 0.1 will be used along with 0.01 and 0.001 with version2 and version3
+respectively. more versions might be used
+
+------------------------------------------------
+
+through four epochs, the lr of .01 (version2) has done the best of the testing set
+with an accuracy of 72% where as version1 has an accuracy of about 52%. version 3 has 
+has achieved 23%. version 3 will be deleted and version 1 and version2 will be compared through
+ten epochs
+
+--------------------------------------------------
+
+after six epochs, version2 achieved about 80% in testing accuracy whereas version1 achieved only
+55%. Version1 will be deleted.
+
+--------------------------------------------------
+
+After ten epochs, version2 reached 90%. Further experiments will look to see if accuracy could be better by 
+fine-tuning with a smaller lr. Eventually I want to finetune the model that started with adam optimizer
+with the sgd optimizer using lr with the best results. I also want to inverse the experiment by 
+using the model that used sgd initially and then finetune with adam.

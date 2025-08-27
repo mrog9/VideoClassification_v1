@@ -1,0 +1,27 @@
+in experiment3 im trying to push the model's performance to achieve a higher
+testing accuracy by finetuning the best model in experiment 1 with lower learning
+rates. version1 is using 5e-5 and version2 is using 1e-5. i might use lower 
+learning rates with other versions. i will also probably continue with more epochs
+on the original model using the same lr it started with to see if that could give
+a higher testing accuracy
+
+-----------------------------------------------------------------------------------
+
+version 1 and 2 haven't shown any increase in improvement from the base model (92% on testing) after
+two epochs.Version3 is finetuning with sgd. it has a lr of 0.01. There will probably be a version4 with learning
+rate of 0.001.
+
+-------------------------------------------------------------------------------
+
+version3 showed significant decrease in performance (83%) so i am going to start over with a lr of 1e-3 compared
+to 1e-2 instead of creating a whole new version.
+
+--------------------------------------------------------------------------------
+
+with version4, i lowered the lr to 1e-4 to finetune the exp1/v3 model (using sgd)
+
+-------------------------------------------------------------------------------
+
+it does not seem there is any improvement finetuning. now for the next set of experiments in
+videoClassification_v3, the best model's layers will be inserted into a more sparse model and
+then finetuned from there using the best model as a teacher and the new sparse model as student.
